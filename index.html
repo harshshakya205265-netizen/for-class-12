@@ -199,4 +199,4 @@ const full=x=>(d.days[key(x)]||[]).filter(Boolean).length===boxes.length;let x=n
 g('ds').textContent=t.filter(Boolean).length+'/'+boxes.length+' today · streak '+n;
 if(d.date){const l=Math.ceil((new Date(d.date+'T00:00')-new Date().setHours(0,0,0,0))/864e5);g('left').textContent=l>=0?l+' days to go':'Set your next date'}}
 g('goal').value=d.goal;g('ndate').value=d.date;g('goal').oninput=e=>{d.goal=e.target.value;save()};g('ndate').onchange=e=>{d.date=e.target.value;save();show()};
-boxes.forEach(b=>b.onchange=()=>{d.days[key(new Date())]=boxes.map(x=>x.checked);save();show()});show()})()</script></body></html>
+boxes.forEach(b=>b.onchange=()=>{d.days[key(new Date())]=boxes.map(x=>x.checked);save();show()});show()})()</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script></body></html>
